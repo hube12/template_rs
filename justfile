@@ -15,19 +15,19 @@ rtests:
 	sudo env "PATH=$PATH" cargo test --workspace -- --test-threads=1 --nocapture
 
 testp TEST PATH:
-	sudo cargo test {{TEST}} --manifest-path {{PATH}} -- --nocapture
+	cargo test {{TEST}} --manifest-path {{PATH}} -- --nocapture
 
 test TEST:
-	sudo cargo test {{TEST}} -- --nocapture
+	cargo test {{TEST}} -- --nocapture
 
 tests:
-	sudo cargo test --workspace -- --test-threads=1 --nocapture
+	cargo test --workspace -- --test-threads=1 --nocapture
 
 bench:
 	cargo bench
 
 lint:
-	cargo clippy
+	cargo clippy --workspace --all-targets -- -D warnings
 
 fmt:
     cargo +nightly fmt --all

@@ -10,7 +10,6 @@ while switch cratetype {
     "bin" => {
         debug("you selected to make a bin crate");
         file::delete("Cargo-lib.toml");
-        file::delete("src/lib.rs");
         file::rename("Cargo-bin.toml", "Cargo.toml");
         false
     }

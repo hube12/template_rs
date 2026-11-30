@@ -2,7 +2,7 @@
 name = "{{project-name}}"
 version = "0.0.0"
 authors = ["{{authors}}"]
-edition = "2021"
+edition = "2024"
 description = "{{project-description}}"
 readme = "README.md"
 repository = "{{project-url}}"
@@ -13,11 +13,16 @@ license = "{{license}}"
 [[bin]]
 name = "{{project-name}}"
 
+[[bench]]
+name = "bench1"
+harness = false # Criterion provides its own main
+
 [dev-dependencies]
 rusty-hook = { version = "0.11"}
-criterion = { version = "0.5", features = ["html_reports"] }
+criterion = { version = "0.8", features = ["html_reports"] }
 
 [dependencies]
+document-features = { version = "0.2.6", optional = true } # Required to build docs
 
 [profile.release]
 opt-level = 3

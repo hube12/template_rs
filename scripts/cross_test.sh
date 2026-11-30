@@ -9,7 +9,7 @@ fi
 
 if [ -e /usr/bin/podman ]; then
   if ! systemctl is-active --quiet podman; then
-    echo "starting docker";
+    echo "starting podman";
     sudo systemctl start podman
   fi
 fi

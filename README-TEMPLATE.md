@@ -4,11 +4,13 @@
 
 You can install `just` with `cargo install just`. Once done you will have the following command to your disposal:
 
-- `just test <test_name> <manifest_path>` : Run a single test with root privilege on a specific manifest path (useful
-  for workspace).
-- `just tests` : Run all tests in the workspace sequentially and with root privilege.
+- `just testp <test_name> <manifest_path>` : Run a single test on a specific manifest path (useful for workspace).
+- `just test <test_name>` : Run a single test.
+- `just tests` : Run all tests in the workspace sequentially.
+- `just rtest`, `just rtestp`, `just rtests` : Same as above but with root privilege.
 - `just bench` : Run benchmark using criterion.
-- `just lint` : Run rustfmt with nightly, useful to format everything before committing.
+- `just fmt` : Run rustfmt with nightly, useful to format everything before committing.
+- `just lint` : Run clippy on all targets, warnings are errors.
 - `just cross` : Run cross test with docker/podman backend
 - `just docker` : Run the dockerfile and extract the result in docker_out
 - `just run <user>` : Run the repository as a specific user.

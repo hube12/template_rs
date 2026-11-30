@@ -8,6 +8,6 @@ fn main() {
 
 fn dummy() {
     fuzz!(|data: &[u8]| {
-        if let Ok(s) = std::str::from_utf8(data) {}
+        if let Ok(_s) = std::str::from_utf8(data) {}
     });
 }
